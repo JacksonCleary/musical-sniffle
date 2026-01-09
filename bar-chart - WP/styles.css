@@ -1,0 +1,12 @@
+.wp-block-some-company-bar-chart {
+
+	& p {
+		margin: 0 auto var(--wp--custom--size--16);
+		text-align: center;
+		width: 100%;
+	}
+
+	& table {
+		display: block;
+	}
+}

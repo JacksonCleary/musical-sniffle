@@ -1,0 +1,17 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 2,
+	"title": "Editorial Carousel Container",
+	"description": "A container to house editorial carousel slides",
+	"textdomain": "some-text-domain",
+	"name": "some-company/editorial-carousel-container",
+	"icon": "slides",
+	"category": "some-text-domain-blocks",
+	"parent": ["some-company/editorial-carousel"],
+	"keywords": ["carousel"],
+	"attributes": {},
+	"supports": {
+		"html": false
+	},
+	"editorScript": "file:../../../dist/blocks/block-editorial-carousel-container/editor.js"
+}

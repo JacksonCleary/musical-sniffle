@@ -1,0 +1,25 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 2,
+	"title": "Editorial Carousel",
+	"description": "Editorial Carousel block",
+	"textdomain": "some-text-domain",
+	"name": "some-company/editorial-carousel",
+	"icon": "slides",
+	"category": "some-text-domain-blocks",
+	"keywords": ["carousel"],
+	"attributes": {
+		"title": {
+			"type": "string",
+			"default": ""
+		}
+	},
+	"supports": {
+		"html": false,
+		"spacing": {
+			"padding": true,
+			"margin": true
+		}
+	},
+	"editorScript": "file:../../../dist/blocks/block-editorial-carousel/editor.js"
+}

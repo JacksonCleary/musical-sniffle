@@ -1,0 +1,33 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 2,
+	"name": "some-company/bar-chart",
+	"title": "Bar Chart",
+	"category": "charts",
+	"icon": "chart-bar",
+	"description": "Display data in a bar chart format",
+	"textdomain": "some-company-com",
+	"attributes": {
+		"chartLabels": {
+			"type": "string"
+		},
+		"chartDataset": {
+			"type": "string"
+		},
+		"chartTitle": {
+			"type": "string",
+			"default": ""
+		},
+		"showChartTitle": {
+			"type": "boolean",
+			"default": false
+		}
+	},
+	"supports": {
+		"html": false
+	},
+	"editorScript": "file:./index.js",
+	"viewScript": "file:./view.js",
+	"render": "file:./markup.php",
+	"style": "file:./styles.css"
+}

@@ -1,0 +1,20 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 2,
+	"title": "Editorial Carousel Slide",
+	"description": "A Editorial Carousel Slide for the Editorial Carousel block.",
+	"textdomain": "some-text-domain",
+	"name": "some-company/editorial-carousel-slide",
+	"parent": ["some-company/editorial-carousel-container"],
+	"category": "some-text-domain-blocks",
+	"attributes": {
+		"slideType": {
+			"type": "string",
+			"default": "image"
+		}
+	},
+	"supports": {
+		"html": false
+	},
+	"editorScript": "file:../../../dist/blocks/block-editorial-carousel-slide/editor.js"
+}
